@@ -1,11 +1,24 @@
-# Мы команда Hackathon Killers!
+# Hackathon Killers: DEX ↔ CEX arbitrage dashboard
 
-На этом хакатоне мы сфокусируемся на реализации задач от спонсора Peanut trade
+**Finds price gaps between Uniswap and Binance and shows which trades would be profitable.**
 
-В рамках хакатона мы хотим реализовать задачи по подсчету цены токенов на юнисвепе, UI для обмена токенов на юнисвепе.
+Built by team Hackathon Killers at the [9th All-Ukrainian Blockchain Hackathon](https://dou.ua/calendar/36908/), March 26–28, 2021, on the Peanut.trade sponsor track.
 
-Также у нас есть идея реализации инструмента по трейдингу токенов между централизованных и децентрализованных биржах.
+This is the **web client**. The server and price watcher are in [hackathon-killers-server](https://github.com/foundervoskres/hackathon-killers-server).
 
-Мы хотим протестировать гипотизу отслеживания рассинхрона цены и выгоды покупки/продажи токенов на юнисвепе и на централизованной бирже по типу биненс.
+## What it does
 
-Если гипотеза подтвердится, то постараемся успеть внедрить в UI аналитику и автоматизацию трейдинга
+- **Token prices**: live Uniswap token prices from the Uniswap subgraph (GraphQL)
+- **Deals**: a list of arbitrage opportunities between Uniswap and Binance, with the expected profit for each
+- **Settings**: the trade budget used to size each deal
+
+## Stack
+
+Next.js · React · Redux · Apollo GraphQL · Material-UI
+
+## Run
+
+```sh
+npm install
+npm run dev
+```
